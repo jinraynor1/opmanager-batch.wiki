@@ -21,9 +21,11 @@
   
 ## Examples
 
-        Set the polling to this interval:
-            [command]        --poll-interval 300
-
         Set the polling to this interface type:
             [command]        --poll-interval 300 --name Modem
+
+        Set  polling interval to all interfaces:
+            [command]        --poll-interval 300
+
+        
 
