@@ -9,12 +9,13 @@
 ## Options
 
 <pre>
---help
-     Show the help page for this command.
+--name <argument>
+     interface name
 
 
 --poll-interval <argument>
      Required. poll interval value
+
 
 </pre>
   
@@ -22,4 +23,7 @@
 
         Set the polling to this interval:
             [command]        --poll-interval 300
+
+        Set the polling to this interface type:
+            [command]        --poll-interval 300 --name Modem
 
