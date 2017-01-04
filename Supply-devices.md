@@ -1,7 +1,7 @@
 # Supply devices
 
 ## Command
-  php commands/supply-devices.php  --help
+  php commands/supply-devices.php  
 
 ## Description
 Currently it can add,delete, process business views from a file or input
@@ -57,7 +57,7 @@ Add the device
 ## Examples
 
         Add by file  
-                   php commands/supply-devices.php --type file --file ../archivo.csv --delete --add --update --discover --business-views
+                   [command] --type file --file ../yourfile.csv --delete --add --update --discover --business-views
 
         Add  specifying row:
-                   php commands/supply-devices.php --type input --row "127.0.0.1,localhost,Windows --add
+                   [command] --type input --row "127.0.0.1,localhost,Windows --add
