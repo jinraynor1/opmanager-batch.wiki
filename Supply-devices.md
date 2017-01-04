@@ -60,4 +60,4 @@ Add the device
                    [command] --type file --file ../yourfile.csv --delete --add --update --discover --business-views
 
         Add  specifying row:
-                   [command] --type input --row "127.0.0.1,localhost,Windows --add
+                   [command] --type input --row "127.0.0.1,localhost,Windows" --add
