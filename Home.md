@@ -16,6 +16,7 @@ return array(
 
 ## Following commands are documented:
 
-[Supply devices](https://github.com/jinraynor1/opmanager-batch/wiki/supply-devices)
-
-[Supply custom monitors](https://github.com/jinraynor1/opmanager-batch/wiki/custom-monitors)
+* [Supply devices](https://github.com/jinraynor1/opmanager-batch/wiki/supply-devices)
+* [Supply custom monitors](https://github.com/jinraynor1/opmanager-batch/wiki/custom-monitors)
+* [Discover interfaces](https://github.com/jinraynor1/opmanager-batch/wiki/Discover-interfaces)
+* [Update interface templates](https://github.com/jinraynor1/opmanager-batch/wiki/update-interface-templates)
