@@ -68,7 +68,9 @@ Add the device
 ## Examples
 
  Add by file  
+
     [command] --type file --file ../yourfile.csv --delete --add --update --discover --business-views
 
- Add  specifying row:
+ Add  specifying row
+
     [command] --type input --row "127.0.0.1,localhost,Windows 8,VISTA1;VISTA2,MiCategoria,Mitipo,5,255.255.255.0" --add
