@@ -69,7 +69,7 @@ Add the device
 
  Add by file  
 
-    [command] --type file --file ../yourfile.csv --delete --add --update --discover --business-views
+    [command] --type file --file ../yourfile.csv --delete --add --update --interfaces --business-views
 
  Add  specifying row
 
